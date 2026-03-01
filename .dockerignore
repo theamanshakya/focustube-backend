@@ -1,0 +1,15 @@
+node_modules
+dist
+coverage
+tests
+*.test.ts
+jest.config.js
+jest.setup.ts
+tsconfig.test.json
+.env
+.env.*
+!.env.example
+*.log
+.git
+.gitignore
+README.md
